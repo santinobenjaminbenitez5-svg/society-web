@@ -10,3 +10,23 @@
   opacity: 1;
   transform: translateY(0);
 }
+/* GALERÍA DESLIZABLE DEL EVENTO */
+.event-gallery {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 12px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.event-gallery::-webkit-scrollbar {
+  display: none;
+}
+
+.event-gallery .event-poster {
+  flex: 0 0 100%;
+  width: 100%;
+  scroll-snap-align: start;
+  object-fit: contain;
+}
